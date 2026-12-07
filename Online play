@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J.K Games</title>
+<style>
+body{margin:0;background:#101020;color:white;font-family:Arial;text-align:center}
+header{background:#191932;padding:25px;color:#00eaff;font-size:28px;font-weight:bold}
+.hero{padding:30px 10px}
+h1{color:#00eaff}
+.card{background:#222244;margin:18px;padding:22px;border-radius:18px}
+button{background:#00d9ff;color:#000;border:0;padding:14px 25px;border-radius:10px;font-weight:bold;font-size:17px}
+a{text-decoration:none}
+footer{padding:25px;color:#aaa}
+</style>
+</head>
+<body>
+<header>🎮 J.K GAMES</header>
+<div class="hero">
+<h1>WELCOME TO J.K GAMES</h1>
+<p>Your Gaming World Starts Here!</p>
+</div>
+<div class="card">
+<h2>🎯 J.K Bubble Shooter</h2>
+<p>1000 Levels | Bomb 💣 | Rocket 🚀</p>
+<a href="https://jk-pop-quest.base44.app" target="_blank">
+<button>▶ PLAY ONLINE</button>
+</a>
+</div>
+<div class="card">
+<h2>📥 APK Downloads</h2>
+<p>Coming Soon!</p>
+</div>
+<div class="card">
+<h2>⭐ About J.K Games</h2>
+<p>Made with ❤️ by J.K</p>
+</div>
+<footer>© 2026 J.K Games</footer>
+</body>
+</html>
